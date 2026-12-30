@@ -62,3 +62,7 @@ Unreal Engine 5.8.4 と Visual Studio 2026 が必要です（上記のとおり 
 ## ブランチと PR
 
 元のリポジトリのルールは [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
+
+## ライセンス
+
+閲覧のための公開です。著作権は作者（澤井直輝）にあり、無断での複製・改変・再配布・利用は認めていません。詳しくは [LICENSE](LICENSE) を参照してください。
